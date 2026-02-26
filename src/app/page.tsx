@@ -22,7 +22,10 @@ export default function Page() {
 
         <Highlights />
         <AboutSection />
-       
+        <CoursesSection />
+        <FeesSection />
+        <PlacementsSection />
+        <GallerySection />
       </main>
 
      
